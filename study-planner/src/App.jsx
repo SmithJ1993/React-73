@@ -1,18 +1,17 @@
 import Header from "./componets/Header"
 import Footer from "./componets/Footer"
+import StudyCard from "./componets/StudyCard"
 
 
 export default function App(){
   const course="FSDI 107"
   return (
     <div>
-    
-    <Header>
-
-    </Header>
-    <Footer>
-
-    </Footer>
+      <Header/>
+      <StudyCard/>
+      <StudyCard/>
+      <StudyCard/>
+      <Footer/>
     </div>
   )
 }
