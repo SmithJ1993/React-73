@@ -1,6 +1,7 @@
 import Header from "./componets/Header"
 import Footer from "./componets/Footer"
-import StudyCard from "./componets/StudyCard"
+import Planner from "./componets/Planner"
+
 
 
 export default function App(){
@@ -8,9 +9,7 @@ export default function App(){
   return (
     <div>
       <Header/>
-      <StudyCard/>
-      <StudyCard/>
-      <StudyCard/>
+      <Planner/>
       <Footer/>
     </div>
   )

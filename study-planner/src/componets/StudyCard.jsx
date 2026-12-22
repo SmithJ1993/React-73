@@ -2,12 +2,9 @@ import BlockPicker from "./BlockPicker";
 import "./StudyCard.css"
 
 
-export default function StudyCard(){
-    const activity = {
-        title: "Read the notes", 
-        category: "Review",
-        minutes: 20
-    };
+export default function StudyCard(props){
+    const activity = props.activity;
+    
 
     return(
         <article>
